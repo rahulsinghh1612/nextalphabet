@@ -256,4 +256,13 @@ export const buildEpisodes: BuildEpisode[] = [
     date: "Episode 25",
     published: true,
   },
+  {
+    number: 26,
+    slug: "26",
+    title: "4 AI employees that work while you sleep",
+    mark: "4 AI employees",
+    description: "Dots, Muse, Grok Bot and Claude Duet compared: what each costs, who can get it and what it's best for.",
+    date: "Episode 26",
+    published: true,
+  },
 ];
