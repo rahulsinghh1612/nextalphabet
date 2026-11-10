@@ -7,7 +7,7 @@ import { EpisodeResourceLink, PromptBlock, ReaStep } from "@/components/episode-
 // claude.com/product/claude-duet + claude.com/pricing.
 
 const STEPS = [
-  { id: "compare", title: "Compare the four" },
+  { id: "compare", title: "Read the details" },
   { id: "pick", title: "Pick the one that fits you" },
   { id: "first-job", title: "Give it its first job" },
   { id: "approvals", title: "Decide what it asks you about" },
@@ -94,9 +94,66 @@ const Line = ({ label, children }: { label: string; children: React.ReactNode })
   </div>
 );
 
+// The chart the reel promises: agents across the top (real product icons), four rows. Scrolls sideways on a phone with
+// the row labels pinned.
+const CHART_COLS = [
+  { name: "Dots", maker: "OpenAI", icon: "/build/ep26/dots.png" },
+  { name: "Muse", maker: "Meta", icon: "/build/ep26/muse.png" },
+  { name: "Grok Bot", maker: "xAI", icon: "/build/ep26/grok.svg" },
+  { name: "Claude Duet", maker: "Anthropic", icon: "/build/ep26/duet.svg" },
+];
+const CHART_ROWS: { label: string; cells: string[] }[] = [
+  { label: "Price a month", cells: ["In ChatGPT Pro or Business Premium", "Free to start, or $20 / $100", "From $30", "In Claude Pro ($20), Max or Ultra"] },
+  { label: "Who can get it", cells: ["Eligible countries, rolling out", "Limited testing, not every country", "Premium, Super, Ultra and Teams plans", "US only, by waitlist"] },
+  { label: "Best for", cells: ["One ongoing goal", "Personal errands", "A team of bots", "Your work apps"] },
+  { label: "Checks with you", cells: ["Account changes and sharing", "Payments and emails", "When approval is needed", "Messages and payments"] },
+  { label: "Its job", cells: ["Your goals", "Your life", "Your team", "Your work"] },
+];
+function Chart() {
+  return (
+    <div className="-mx-1 overflow-x-auto px-1 pb-3">
+      <div className="min-w-[600px] overflow-hidden rounded-xl border-2 border-[#141414] bg-white shadow-[4px_4px_0_0_#141414]">
+        <table className="w-full border-collapse text-left text-[14px] leading-5">
+          <thead>
+            <tr>
+              <th className="sticky left-0 z-10 w-[120px] bg-white p-3" />
+              {CHART_COLS.map((c) => (
+                <th key={c.name} className="border-l border-[#eee9de] p-3 align-bottom font-normal">
+                  <img src={c.icon} alt="" className="mb-2 h-10 w-10 object-contain" />
+                  <div className="font-semibold text-foreground">{c.name}</div>
+                  <div className="text-[13px] text-muted-foreground">{c.maker}</div>
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {CHART_ROWS.map((r) => (
+              <tr key={r.label} className="border-t border-[#eee9de]">
+                <th scope="row" className="sticky left-0 z-10 bg-white p-3 align-top text-[13px] font-semibold text-muted-foreground">{r.label}</th>
+                {r.cells.map((cell, i) => (
+                  <td key={i} className="border-l border-[#eee9de] p-3 align-top text-foreground">
+                    {r.label === "Its job" ? <span className="rounded-md bg-[#ffe36e] px-1.5 py-0.5 font-semibold">{cell}</span> : cell}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-3 text-[13px] text-muted-foreground sm:hidden">Swipe the chart to see all four.</p>
+    </div>
+  );
+}
+
 export default function Episode26() {
   return (
     <div className="space-y-12 text-[15px] leading-7">
+      <section>
+        <h2 className="mb-3 text-lg font-semibold tracking-tight">The full comparison</h2>
+        <p className="mb-5 text-muted-foreground">Checked on each company&apos;s own page on November 10, 2026.</p>
+        <Chart />
+      </section>
+
       <section>
         <h2 className="mb-3 text-lg font-semibold tracking-tight">Start here: copy this prompt</h2>
         <p className="mb-5 text-muted-foreground">Paste it into ChatGPT or Claude. It asks you three questions, picks the right agent for you and walks you through setting it up.</p>
@@ -129,7 +186,7 @@ Never enter a password or payment details for me. At the end, list what's done a
         </ol>
       </section>
 
-      <ReaStep n={1} id="compare" title="Compare the four">
+      <ReaStep n={1} id="compare" title="Read the details">
         <p className="mb-5 text-muted-foreground">Same idea, four different jobs. Prices are per month.</p>
         <div className="grid gap-4 sm:grid-cols-2">
           {AGENTS.map((a) => (
