@@ -265,4 +265,13 @@ export const buildEpisodes: BuildEpisode[] = [
     date: "Episode 26",
     published: true,
   },
+  {
+    number: 27,
+    slug: "27",
+    title: "Make reels with Claude, for free",
+    mark: "for free",
+    description: "My reel setup in four steps: the desktop app, one prompt, three reels you like and your own rules.",
+    date: "Episode 27",
+    published: true,
+  },
 ];
