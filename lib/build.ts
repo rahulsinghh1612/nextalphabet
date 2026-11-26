@@ -274,4 +274,13 @@ export const buildEpisodes: BuildEpisode[] = [
     date: "Episode 27",
     published: true,
   },
+  {
+    number: 28,
+    slug: "28",
+    title: "Use Claude Code for free",
+    mark: "for free",
+    description: "One open source tool runs Claude Code on the free plans of 87 AI companies. Set up in four steps.",
+    date: "Episode 28",
+    published: true,
+  },
 ];
