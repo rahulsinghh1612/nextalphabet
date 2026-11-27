@@ -19,7 +19,7 @@ export default async function BuildHome() {
     <main className="px-6">
       <div className="mx-auto max-w-5xl">
         <div className="flex items-end gap-4 pt-8 sm:gap-6 sm:pt-10">
-          <BuildCharacter pose="wave" className="w-[72px] shrink-0 sm:w-[96px]" />
+          <BuildCharacter pose="present" className="w-[72px] shrink-0 sm:w-[96px]" />
           <div className="min-w-0 pb-1">
             <h1 className="ep-title"><span className="ep-mark">Build</span></h1>
             <div className="mt-4"><BuildIntro /></div>
