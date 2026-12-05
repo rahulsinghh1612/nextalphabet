@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function TractionTermsPage() {
   return (
-    <LegalPage title="Terms of Use" updated="12 July 2026">
+    <LegalPage title="Terms of Use" updated="5 December 2026">
       <p>
         These Terms of Use (&quot;Terms&quot;) govern your use of Traction
         (the &quot;App&quot;), made by Rahul Singh (&quot;we&quot;,
@@ -50,7 +50,7 @@ export default function TractionTermsPage() {
 
       <h2>Subscriptions and purchases</h2>
       <p>
-        Traction Pro is offered through in app purchases processed by
+        Access to the App is offered through in app purchases processed by
         Apple through the App Store, currently available as a monthly
         automatically renewing subscription, an annual automatically
         renewing subscription, or a one time lifetime purchase. Prices are
@@ -76,12 +76,30 @@ export default function TractionTermsPage() {
           Manage Subscription option inside the App.
         </li>
         <li>
-          Any unused portion of a free trial period, if one is offered,
-          will be forfeited once you purchase a subscription.
+          The annual subscription may start with a free trial, as shown in
+          the App. If you do not cancel at least 24 hours before the trial
+          ends, the trial converts automatically into a paid annual
+          subscription and your Apple ID account is charged at the price
+          shown when you started the trial. If you allow notifications, the
+          App also reminds you about two days before the trial ends, but you
+          remain responsible for cancelling in time if you do not want to
+          continue.
+        </li>
+        <li>
+          Any unused portion of a free trial period will be forfeited if
+          you purchase a different subscription or the lifetime purchase
+          during the trial.
         </li>
         <li>
           The lifetime purchase is a single, nonrecurring payment and does
-          not renew.
+          not renew. &quot;Lifetime&quot; means access to the App for as long
+          as we continue to offer and support it, not for any fixed period,
+          for the Apple ID used to make the purchase.
+        </li>
+        <li>
+          Buying the lifetime purchase does not cancel an existing monthly or
+          annual subscription. You need to cancel that subscription yourself
+          in your Apple ID account settings to avoid being charged again.
         </li>
         <li>
           All billing, refunds, and payment disputes are handled by Apple
@@ -90,14 +108,18 @@ export default function TractionTermsPage() {
         </li>
       </ul>
 
-      <h2>Free features and limits</h2>
+      <h2>Access and founding members</h2>
       <p>
-        The App currently offers a free tier limited to one active goal
-        and three active habits. Traction Pro removes these limits and
-        unlocks additional features described within the App. We may
-        change the features included in the free tier or in Traction Pro
-        at our discretion, and will make reasonable efforts to communicate
-        material changes within the App.
+        A trial, subscription, or lifetime purchase gives you access to
+        all features of the App; there is no separate free tier. People who
+        used the App before version 2.0, when it offered a free tier, are
+        founding members: when they update to version 2.0 on a device where
+        they already used the App, they keep access to all features without
+        charge. Founding member access belongs to that installation of the
+        App and may not carry over if the App is deleted and reinstalled or
+        moved to a new device. We may change the features of the
+        App at our discretion, and will make reasonable efforts to
+        communicate material changes within the App.
       </p>
 
       <h2>Acceptable use</h2>
@@ -127,9 +149,9 @@ export default function TractionTermsPage() {
 
       <h2>Third party services</h2>
       <p>
-        The App relies on services provided by Apple and RevenueCat to
-        operate, including purchase processing and subscription
-        management. Your use of those services is also governed by their
+        The App relies on services provided by Apple, RevenueCat, and
+        PostHog, including purchase processing, subscription management,
+        and anonymous usage analytics as described in our Privacy Policy. Your use of those services is also governed by their
         own terms, which we encourage you to review. We are not
         responsible for any outage, error, or change made by these third
         parties that affects the App.
