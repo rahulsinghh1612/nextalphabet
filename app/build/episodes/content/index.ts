@@ -25,6 +25,9 @@ import Episode22 from "./22";
 import Episode23 from "./23";
 import Episode24 from "./24";
 import Episode25 from "./25";
+import Episode26 from "./26";
+import Episode27 from "./27";
+import Episode28 from "./28";
 
 export const episodeContent: Record<number, ComponentType> = {
   0: Episode0,
@@ -53,4 +56,7 @@ export const episodeContent: Record<number, ComponentType> = {
   23: Episode23,
   24: Episode24,
   25: Episode25,
+  26: Episode26,
+  27: Episode27,
+  28: Episode28,
 };
