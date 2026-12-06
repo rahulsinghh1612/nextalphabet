@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function TractionTermsPage() {
   return (
-    <LegalPage title="Terms of Use" updated="5 December 2026">
+    <LegalPage title="Terms of Use" updated="6 December 2026">
       <p>
         These Terms of Use (&quot;Terms&quot;) govern your use of Traction
         (the &quot;App&quot;), made by Rahul Singh (&quot;we&quot;,
@@ -42,7 +42,7 @@ export default function TractionTermsPage() {
         All habits, goals, milestones, and related information you create
         in the App (&quot;Your Content&quot;) are stored locally on your
         device. You are solely responsible for keeping backups of Your
-        Content using the App&apos;s Export Data feature. We are not
+        Content using the App&apos;s Export backup feature. We are not
         responsible for any loss of Your Content resulting from loss of
         your device, device damage, deletion of the App, operating system
         changes, or any other cause.

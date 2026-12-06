@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function TractionPrivacyPage() {
   return (
-    <LegalPage title="Privacy Policy" updated="5 December 2026">
+    <LegalPage title="Privacy Policy" updated="6 December 2026">
       <p>
         This Privacy Policy explains how Traction, made by Rahul Singh
         (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), handles
@@ -107,9 +107,9 @@ export default function TractionPrivacyPage() {
 
       <h2>Backup and data export</h2>
       <p>
-        The App includes an Export Data feature that creates a file
-        containing your habit and goal data, and an Import Data feature to
-        restore it. That file is created on your device and only goes
+        The App includes an Export backup feature (Settings, Your data)
+        that creates a file containing your habit and goal data, and a
+        Restore from backup feature to bring it back. That file is created on your device and only goes
         wherever you choose to send it, for example Files, AirDrop,
         Messages, or email, using Apple&apos;s standard share sheet. We do
         not receive, store, or have access to this file unless you
@@ -190,7 +190,8 @@ export default function TractionPrivacyPage() {
         above, most privacy rights,
         including access, correction, deletion, and portability of your
         habit and goal data, are exercised directly on your device using
-        the App&apos;s own Export Data, Import Data, and delete features.
+        the App&apos;s own Export backup, Restore from backup, and delete
+        features.
         For any request relating to purchase records held by Apple or
         RevenueCat, you can contact those providers directly, or contact us
         using the details below and we will assist you.

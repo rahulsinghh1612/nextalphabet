@@ -1,1 +1,1 @@
-export const tractionSupportEmail = "rahulsi1612@gmail.com";
+export const tractionSupportEmail = "rahul@nextalphabet.com";
