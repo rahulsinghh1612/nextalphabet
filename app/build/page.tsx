@@ -54,6 +54,17 @@ export default async function BuildHome() {
           ))}
         </section>
 
+        <section className="pt-14 sm:pt-16">
+          <h2 className="mb-4 text-xl font-semibold tracking-tight">Put it into practice</h2>
+          <Link href={`${basePath}/platform`} className="group -mx-4 flex items-center justify-between gap-4 rounded-xl px-4 py-5 transition-colors hover:bg-muted">
+            <div>
+              <h3 className="text-[17px] font-medium leading-7 tracking-tight sm:text-lg">iOS, Android or Web: what should you build first?</h3>
+              <p className="mt-1 text-[15px] leading-6 text-muted-foreground">Eight questions. Two minutes. Your starting point.</p>
+            </div>
+            <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5" />
+          </Link>
+        </section>
+
         <section className="pb-14 pt-16 sm:pb-16 sm:pt-20">
           <div className="mb-4 flex items-baseline justify-between">
             <h2 className="text-xl font-semibold tracking-tight">Products I&apos;ve built</h2>

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Newsreader } from "next/font/google";
-import { founder } from "@/lib/constants";
+import { BuildFooter } from "@/components/build-footer";
 import "../globals.css";
 
 const inter = Inter({
@@ -29,16 +29,7 @@ export default function BuildLayout({
     <html lang="en" className={`build-paper ${inter.variable} ${newsreader.variable}`}>
       <body className="font-sans text-foreground antialiased">
         {children}
-        <footer className="px-6 py-8">
-          <div className="mx-auto flex max-w-5xl flex-col gap-2 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-            <a href={founder.twitter} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-foreground">
-              By {founder.name}
-            </a>
-            <a href={founder.twitter} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-foreground">
-              {founder.twitterHandle}
-            </a>
-          </div>
-        </footer>
+        <BuildFooter />
       </body>
     </html>
   );
