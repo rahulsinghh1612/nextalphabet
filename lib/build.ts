@@ -283,4 +283,13 @@ export const buildEpisodes: BuildEpisode[] = [
     date: "Episode 28",
     published: true,
   },
+  {
+    number: 29,
+    slug: "29",
+    title: "7 new rules for AI agents",
+    mark: "7 new rules",
+    description: "Anthropic’s new way of working with Claude Code, explained simply. One prompt sets it up in your project.",
+    date: "Episode 29",
+    published: true,
+  },
 ];
